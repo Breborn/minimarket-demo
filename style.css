@@ -715,11 +715,18 @@ button {
   transition: var(--transition);
 }
 
-.q-chip.active,
-.q-chip:hover {
+.q-chip.active {
   background: var(--forest-deep);
   border-color: var(--forest-deep);
   color: #FFF;
+}
+
+@media (hover: hover) {
+  .q-chip:hover {
+    background: var(--forest-deep);
+    border-color: var(--forest-deep);
+    color: #FFF;
+  }
 }
 
 .category-tabs-bar {
@@ -758,16 +765,26 @@ button {
   border-radius: var(--radius-pill);
 }
 
-.cat-tab.active,
-.cat-tab:hover {
+.cat-tab.active {
   background: var(--wood-amber);
   border-color: var(--wood-amber);
   color: #FFFFFF;
 }
 
-.cat-tab.active small,
-.cat-tab:hover small {
+.cat-tab.active small {
   background: #1E1712;
+}
+
+@media (hover: hover) {
+  .cat-tab:hover {
+    background: var(--wood-amber);
+    border-color: var(--wood-amber);
+    color: #FFFFFF;
+  }
+
+  .cat-tab:hover small {
+    background: #1E1712;
+  }
 }
 
 .age18-category-strip {
