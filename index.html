@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>MARKET • Minimarket, Frescos &amp; Botillería | Pedidos Online</title>
+  <meta name="description" content="Minimarket de barrio y botillería con cava fría a 2°C. Abarrotes, pan del día, snacks, cervezas artesanales, vinos, destilados y combos con retiro express o delivery directo por WhatsApp.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css?v=1.0">
+</head>
+<body>
+
+  <!-- Top Announcement Bar (Breborn) -->
+  <aside class="breborn-top-bar">
+    <div class="breborn-container">
+      <div class="breborn-center-msg">
+        <span class="breborn-pulse"></span>
+        <span class="breborn-text">Proyecto de página creado por <a href="https://breborn.cl" target="_blank" rel="noopener"><strong>Breborn</strong></a></span>
+      </div>
+      <a href="https://wa.me/56956823670?text=%C2%A1Hola%20Breborn!%20Me%20encant%C3%B3%20la%20maqueta%20de%20Minimarket%20y%20Botiller%C3%ADa.%20Quiero%20cotizar%20una%20p%C3%A1gina%20web%20para%20mi%20local." target="_blank" rel="noopener" class="breborn-btn">
+        Cotizar mi página ➔
+      </a>
+    </div>
+  </aside>
+
+  <!-- Luminous Two-Tier Centered Header (Breborn Editorial Family) -->
+  <header class="navbar-campus" id="navbar">
+    <div class="nav-container-campus">
+      <div class="campus-logo-wrap">
+        <a href="#" class="campus-logo-link" aria-label="Inicio Market Minimarket y Botillería">
+          <div class="campus-logo-badge">
+            <img src="assets/logo_minimarket_circle.svg" alt="MARKET • Minimarket, Frescos y Botillería" class="campus-logo-img">
+          </div>
+        </a>
+      </div>
+
+      <nav class="campus-nav-row" aria-label="Navegación Principal">
+        <a href="#catalogo" class="campus-nav-link" data-jump-cat="combos">Combos &amp; Ofertas</a>
+        <a href="#catalogo" class="campus-nav-link" data-jump-cat="frescos">Pan &amp; Abarrotes</a>
+        <a href="#catalogo" class="campus-nav-link nav-link-age18" data-jump-cat="cervezas">Botillería <span class="pill-18">+18</span></a>
+        <a href="#horarios" class="campus-nav-link">Despacho &amp; Horarios</a>
+
+        <button type="button" class="cart-pill-btn" id="openCartHeaderBtn" aria-label="Abrir canasta de compras">
+          <span class="cart-emoji">🛒</span>
+          <span class="cart-badge-num" id="headerCartCount">0</span>
+          <strong class="cart-badge-total" id="headerCartTotal">$0</strong>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <a href="#catalogo" class="m-nav-item" data-jump-cat="combos">🔥 Combos &amp; Promos de Junta</a>
+      <a href="#catalogo" class="m-nav-item" data-jump-cat="frescos">🥖 Pan del Día, Lácteos &amp; Abarrotes</a>
+      <a href="#catalogo" class="m-nav-item" data-jump-cat="cervezas">🍺 Botillería Helada (+18)</a>
+      <a href="#horarios" class="m-nav-item">🕒 Horarios &amp; Zonas de Reparto</a>
+      <button type="button" class="btn-hero-primary btn-full" id="openCartMobileMenuBtn">🛒 Ver Mi Canasta (<span id="mobileMenuCartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <!-- Full-Bleed Luminous Photo Carousel Hero -->
+  <section class="hero-carousel-section" id="inicio">
+    <div class="hero-slides" id="heroSlides">
+      <div class="hero-slide active" data-slide="0">
+        <img src="assets/hero_minimarket_interior.jpg" alt="Interior luminoso de Minimarket de barrio con despensa, frescos y cava fría" fetchpriority="high">
+      </div>
+      <div class="hero-slide" data-slide="1">
+        <img src="assets/botilleria_cervezas_vinos.jpg" alt="Selección de cervezas artesanales heladas, vinos reserva y destilados" loading="lazy">
+      </div>
+      <div class="hero-slide" data-slide="2">
+        <img src="assets/combos_picoteo_previa.jpg" alt="Combos de junta con bebidas frías, cervezas y tabla de picoteo" loading="lazy">
+      </div>
+      <div class="hero-slide" data-slide="3">
+        <img src="assets/frescos_pan_despensa.jpg" alt="Pan marraqueta y hallulla recién horneado, huevos de campo, queso y paltas" loading="lazy">
+      </div>
+    </div>
+
+    <div class="hero-scrim"></div>
+
+    <div class="hero-content-wrap">
+      <a href="#catalogo" class="hero-pill-badge">
+        <span>🛵 Delivery en 30 min o Retiro Express en Local • 0% recargo de apps ➔</span>
+      </a>
+
+      <h1 class="hero-main-title" id="heroMainTitle">TU MARKET DE BARRIO</h1>
+      <p class="hero-script-subtitle" id="heroScriptSub">Despensa, Frescos &amp; Botillería</p>
+
+      <p class="hero-lead-copy" id="heroLeadCopy">
+        Pan calentito del día, abarrotes esenciales, snacks y <strong>cava fría a 2°C con cervezas, vinos y destilados</strong>. Arma tu pedido online en segundos y recíbelo directo por WhatsApp.
+      </p>
+
+      <div class="hero-cta-group">
+        <a href="#catalogo" class="btn-hero-primary" data-jump-cat="combos">
+          🛒 Hacer Pedido Online
+        </a>
+        <a href="#catalogo" class="btn-hero-secondary" data-jump-cat="cervezas">
+          🍺 Ver Botillería +18
+        </a>
+      </div>
+    </div>
+
+    <button type="button" class="carousel-arrow prev" id="heroPrev" aria-label="Foto anterior">‹</button>
+    <button type="button" class="carousel-arrow next" id="heroNext" aria-label="Siguiente foto">›</button>
+
+    <div class="carousel-dots" id="heroDots">
+      <button type="button" class="c-dot active" data-dot="0" aria-label="Minimarket"></button>
+      <button type="button" class="c-dot" data-dot="1" aria-label="Botillería Helada"></button>
+      <button type="button" class="c-dot" data-dot="2" aria-label="Combos & Picoteo"></button>
+      <button type="button" class="c-dot" data-dot="3" aria-label="Pan & Frescos"></button>
+    </div>
+  </section>
+
+  <!-- Key Store Highlights Strip -->
+  <section class="highlights-strip">
+    <div class="section-container highlights-grid">
+      <div class="hl-item">
+        <strong>❄️ Cava Fría a 2°C</strong>
+        <span>Cervezas, espumantes, bebidas y hielo listos</span>
+      </div>
+      <div class="hl-item">
+        <strong>🛵 Despacho 25–40 min</strong>
+        <span>Envío gratis por compras desde $25.000</span>
+      </div>
+      <div class="hl-item">
+        <strong>🥖 Pan &amp; Frescos del Día</strong>
+        <span>Horneado mañana y tarde + huevos y cecinas</span>
+      </div>
+      <div class="hl-item">
+        <strong>💳 Todo Medio de Pago</strong>
+        <span>Máquina de tarjetas en puerta, transferencia o efectivo</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 50/50 Interactive Cursive Split Showcase (Almacén vs Botillería +18) -->
+  <section class="split-showcase-campus" aria-label="Secciones Principales">
+    <a href="#catalogo" class="split-pane-campus" data-jump-cat="frescos">
+      <img src="assets/frescos_pan_despensa.jpg" alt="Pan del día, huevos, paltas y despensa" loading="lazy">
+      <div class="split-pane-overlay">
+        <span class="split-cursive">Almacén</span>
+        <span class="split-caption">Pan, Frescos &amp; Despensa ➔</span>
+      </div>
+    </a>
+    <a href="#catalogo" class="split-pane-campus" data-jump-cat="cervezas">
+      <img src="assets/botilleria_cervezas_vinos.jpg" alt="Botillería con cervezas artesanales, vinos y piscos" loading="lazy">
+      <div class="split-pane-overlay">
+        <span class="split-cursive">Botillería</span>
+        <span class="split-caption">Cervezas, Vinos &amp; Licores +18 ➔</span>
+      </div>
+    </a>
+  </section>
+
+  <!-- Interactive Store Catalog with Search, Quick Filters & 6 Categories -->
+  <section class="section section-sand-texture" id="catalogo">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="editorial-kicker">CATÁLOGO INTERACTIVO • PRECIOS DE LOCAL SIN COMISIONES</span>
+        <h2 class="section-title-editorial">Arma tu canasta en <span class="text-terracotta">un par de clics</span></h2>
+        <p class="section-subtitle-editorial">
+          Combina productos de almacén, panadería y botillería en un mismo pedido con envío directo al WhatsApp del local.
+        </p>
+      </div>
+
+      <!-- Search & Quick Filter Toolbar -->
+      <div class="catalog-toolbar">
+        <div class="search-box-wrap">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input type="search" id="catalogSearchInput" placeholder="Buscar cerveza, pisco, vino, pan, hielo, carbón, huevos..." aria-label="Buscar productos en el minimarket">
+          <button type="button" class="clear-search-btn" id="clearSearchBtn" hidden aria-label="Limpiar búsqueda">✕</button>
+        </div>
+
+        <div class="quick-toggles">
+          <button type="button" class="q-chip active" data-qfilter="all">Todos</button>
+          <button type="button" class="q-chip" data-qfilter="cold">❄️ Listos en Frío</button>
+          <button type="button" class="q-chip" data-qfilter="promo">🔥 Ofertas &amp; Packs</button>
+        </div>
+      </div>
+
+      <!-- 6 Category Tabs -->
+      <div class="category-tabs-bar" id="categoryTabs" role="tablist">
+        <button type="button" class="cat-tab active" data-cat="combos">🔥 Combos &amp; Promos</button>
+        <button type="button" class="cat-tab" data-cat="cervezas">🍺 Cervezas &amp; Sidras <small>+18</small></button>
+        <button type="button" class="cat-tab" data-cat="licores">🥃 Vinos &amp; Destilados <small>+18</small></button>
+        <button type="button" class="cat-tab" data-cat="frescos">🥖 Pan, Lácteos &amp; Frescos</button>
+        <button type="button" class="cat-tab" data-cat="despensa">🛒 Despensa &amp; Snacks</button>
+        <button type="button" class="cat-tab" data-cat="bebidas">🧊 Bebidas &amp; Hielo</button>
+      </div>
+
+      <!-- Responsible Alcohol Notice Strip (visible on +18 categories) -->
+      <div class="age18-category-strip" id="age18Strip" hidden>
+        <div class="age18-strip-left">
+          <span class="badge-18-solid">🔞 +18</span>
+          <span><strong>Venta exclusiva a mayores de 18 años (Ley 19.925).</strong> Se solicitará cédula de identidad vigente al entregar o retirar bebidas alcohólicas.</span>
+        </div>
+        <span class="age18-verified-pill" id="age18VerifiedBadge" hidden>✓ Edad +18 confirmada</span>
+      </div>
+
+      <!-- Dynamic Products Grid -->
+      <div class="products-grid-4" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- 4-Card Editorial Experience + Pinned Store & Botillería Legal Hours Board -->
+  <section class="section section-cream-clean" id="horarios">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="editorial-kicker">CERCANÍA, RAPIDEZ &amp; CONFIANZA</span>
+        <h2 class="section-title-editorial">Por qué pedir directo <span class="text-terracotta">a nuestro local</span></h2>
+      </div>
+
+      <div class="editorial-4-grid">
+        <article class="ed-card">
+          <img src="assets/botilleria_cervezas_vinos.jpg" alt="Cava fría a 2 grados" loading="lazy">
+          <div class="ed-card-body">
+            <h4>Frío Real de Cava (2°C)</h4>
+            <p>Cervezas, espumantes, vinos blancos y bebidas salen directo desde nuestras cámaras de frío listos para servir.</p>
+          </div>
+        </article>
+
+        <article class="ed-card">
+          <img src="assets/frescos_pan_despensa.jpg" alt="Pan fresco y reposición diaria" loading="lazy">
+          <div class="ed-card-body">
+            <h4>Pan Calentito &amp; Frescos</h4>
+            <p>Marraquetas y hallullas recién salidas en doble horneada diaria, paltas en su punto, huevos de campo y cecinas laminadas.</p>
+          </div>
+        </article>
+
+        <article class="ed-card">
+          <img src="assets/combos_picoteo_previa.jpg" alt="Combos armados sin recargo de apps" loading="lazy">
+          <div class="ed-card-body">
+            <h4>Precios Justos (Sin Apps)</h4>
+            <p>Pagas el mismo precio de estantería sin el 25% o 30% de sobreprecio que cobran las aplicaciones de reparto externas.</p>
+          </div>
+        </article>
+
+        <article class="ed-card">
+          <img src="assets/bebidas_hielo_frio.jpg" alt="Hielo purificado, jugos y bebidas" loading="lazy">
+          <div class="ed-card-body">
+            <h4>Retiro en 10 min o Delivery</h4>
+            <p>Pasa a retirar tu bolsa armada sin hacer fila o recíbela en tu puerta con máquina Redcompra inalámbrica.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Pinned Glass Schedule & Legal Alcohol Hours Board -->
+      <div class="pinned-board-wrap">
+        <div class="pinned-pin" aria-hidden="true"></div>
+        <div class="pinned-glass-board">
+          <div class="board-left">
+            <img src="assets/logo_minimarket_circle.svg" alt="Sello Market Minimarket & Botillería" class="board-seal">
+            <div>
+              <span class="board-kicker">UBICACIÓN, REPARTO &amp; NORMATIVA</span>
+              <h3 class="board-title">AV. PRINCIPAL 742 • ESQUINA LOS ARRAYANES</h3>
+              <p class="board-sub">Reparto propio en radio de 4,5 km ($1.500 fijo o <strong>GRATIS desde $25.000</strong>). Retiro express sin costo en mostrador preferencial.</p>
+            </div>
+          </div>
+
+          <div class="board-right">
+            <div class="board-schedule-row">
+              <span>🥖 Minimarket &amp; Panadería</span>
+              <strong>Lun a Dom • 08:00 a 23:00 hrs</strong>
+            </div>
+            <div class="board-schedule-row">
+              <span>🍷 Venta Alcohol (Dom–Jue)</span>
+              <strong>09:00 a 00:00 hrs (Ley 19.925)</strong>
+            </div>
+            <div class="board-schedule-row">
+              <span>🍺 Venta Alcohol (Vie, Sáb &amp; Vísp.)</span>
+              <strong>09:00 a 02:00 hrs en local</strong>
+            </div>
+            <div class="board-actions">
+              <a href="#catalogo" class="btn-board-quote" data-jump-cat="combos">🛒 Armar Mi Pedido</a>
+              <button type="button" class="btn-board-visit" id="openCartBoardBtn">🛍️ Ver Canasta</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Commercial Breborn Banner -->
+  <section class="breborn-promo-section">
+    <div class="section-container">
+      <div class="breborn-promo-card">
+        <div>
+          <span class="promo-tag">DISEÑO WEB PARA COMERCIOS • BREBORN.CL</span>
+          <h3>¿Tienes un Minimarket, Almacén o Botillería?</h3>
+          <p>Recibe pedidos ordenados directo en tu WhatsApp con buscador de productos, verificación +18 para alcohol, cálculo automático de delivery y 0% comisión por venta.</p>
+        </div>
+        <a href="https://wa.me/56956823670?text=%C2%A1Hola%20Breborn!%20Vi%20la%20maqueta%20de%20Minimarket%20y%20Botiller%C3%ADa%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD%20para%20mi%20negocio." target="_blank" rel="noopener" class="btn-promo-breborn">
+          Quiero esta web para mi local ➔
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-editorial">
+    <div class="section-container footer-grid">
+      <div class="footer-brand-col">
+        <img src="assets/logo_minimarket_circle.svg" alt="MARKET Minimarket y Botillería" class="footer-seal">
+        <div>
+          <strong>MARKET • Minimarket, Frescos &amp; Botillería</strong>
+          <p>Muestra demostrativa para minimarkets, almacenes de barrio y botillerías en Chile. Bebe con moderación • Prohibida la venta de alcohol a menores de 18 años.</p>
+        </div>
+      </div>
+
+      <div class="footer-cta-col">
+        <span class="footer-credit">Proyecto de página creado por <a href="https://breborn.cl" target="_blank" rel="noopener"><strong>Breborn</strong></a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom Cart Summary Bar (visible when cart has >= 1 item) -->
+  <div class="floating-cart-bar" id="floatingCartBar" hidden>
+    <div class="fcb-left">
+      <span class="fcb-count" id="fcbCount">0</span>
+      <div>
+        <strong id="fcbTitle">Tu Canasta</strong>
+        <small id="fcbDeliveryHint">Agrega productos para envío gratis</small>
+      </div>
+    </div>
+    <div class="fcb-right">
+      <strong class="fcb-total" id="fcbTotal">$0</strong>
+      <button type="button" class="fcb-btn" id="openCartFloatingBtn">Finalizar Pedido ➔</button>
+    </div>
+  </div>
+
+  <!-- Slide-Out Shopping Cart & WhatsApp Checkout Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Canasta de compra" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <span class="drawer-kicker">PEDIDO DIRECTO SIN COMISIONES</span>
+        <h3>🛒 Tu Canasta</h3>
+      </div>
+      <button type="button" class="drawer-close-btn" id="closeCartBtn" aria-label="Cerrar canasta">✕</button>
+    </div>
+
+    <!-- Free Delivery Progress Bar -->
+    <div class="free-ship-box" id="freeShipBox">
+      <div class="free-ship-text" id="freeShipText">¡Envío GRATIS por compras desde $25.000!</div>
+      <div class="free-ship-track">
+        <div class="free-ship-fill" id="freeShipFill" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <div class="drawer-body">
+      <!-- Delivery vs Pickup Switch -->
+      <div class="delivery-mode-toggle" role="radiogroup" aria-label="Modalidad de entrega">
+        <button type="button" class="d-mode-btn active" data-dmode="delivery">
+          <strong>🛵 Delivery</strong>
+          <small>$1.500 (Gratis &gt;$25k)</small>
+        </button>
+        <button type="button" class="d-mode-btn" data-dmode="retiro">
+          <strong>🏪 Retiro en Local</strong>
+          <small>$0 • Listo en 10 min</small>
+        </button>
+      </div>
+
+      <!-- Cart Items List -->
+      <div class="cart-items-list" id="cartItemsList"></div>
+
+      <!-- Checkout Contact & Delivery Form (shown when cart has items) -->
+      <div class="checkout-form-block" id="checkoutFormBlock" hidden>
+        <h4 class="checkout-subtitle">Datos para tu entrega</h4>
+
+        <div class="c-field">
+          <label for="chkName">Nombre y Apellido <span class="req">*</span></label>
+          <input type="text" id="chkName" placeholder="Ej: Rodrigo Muñoz" autocomplete="name">
+        </div>
+
+        <div class="c-field">
+          <label for="chkPhone">Teléfono / WhatsApp <span class="req">*</span></label>
+          <input type="tel" id="chkPhone" placeholder="Ej: +56 9 8765 4321" autocomplete="tel">
+        </div>
+
+        <div class="c-field" id="chkAddressGroup">
+          <label for="chkAddress">Dirección y N° / Depto <span class="req">*</span></label>
+          <input type="text" id="chkAddress" placeholder="Ej: Los Arrayanes 450, Casa 3" autocomplete="street-address">
+        </div>
+
+        <div class="c-field">
+          <label for="chkPayment">Medio de Pago</label>
+          <select id="chkPayment">
+            <option value="Tarjeta Débito / Crédito (Máquina inalámbrica)">💳 Tarjeta Débito / Crédito (llevamos máquina)</option>
+            <option value="Transferencia Bancaria">🏦 Transferencia Bancaria</option>
+            <option value="Efectivo">💵 Efectivo</option>
+          </select>
+        </div>
+
+        <div class="c-field">
+          <label for="chkNotes">Notas opcionales <small>(timbre, vuelto, etc.)</small></label>
+          <input type="text" id="chkNotes" placeholder="Ej: Portón café / Pago con $20.000">
+        </div>
+
+        <!-- Automatic +18 Legal Confirmation when cart contains alcohol -->
+        <label class="age18-checkout-check" id="chkAge18Box" hidden>
+          <input type="checkbox" id="chkAge18Input">
+          <span><strong>🔞 Pedido con alcohol (+18):</strong> Declaro ser mayor de 18 años y presentaré cédula de identidad al recibir o retirar (Ley 19.925).</span>
+        </label>
+
+        <div class="checkout-alert" id="checkoutAlert" hidden></div>
+      </div>
+    </div>
+
+    <div class="drawer-footer" id="drawerFooter">
+      <div class="totals-breakdown">
+        <div class="t-row"><span>Subtotal productos</span><strong id="sumSubtotal">$0</strong></div>
+        <div class="t-row"><span id="sumDeliveryLabel">Despacho a domicilio</span><strong id="sumDelivery">$0</strong></div>
+        <div class="t-row t-row-grand"><span>Total a Pagar</span><strong id="sumGrandTotal">$0</strong></div>
+      </div>
+
+      <button type="button" class="btn-wa-checkout" id="sendOrderWaBtn">
+        <span>💬</span> Enviar Pedido por WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Smart +18 Age Verification Modal (Ley 19.925 Chile) -->
+  <div class="age-modal-overlay" id="ageGateModal" hidden role="dialog" aria-modal="true" aria-labelledby="ageModalTitle">
+    <div class="age-modal-card">
+      <span class="age-modal-badge">🔞 VENTA RESPONSABLE • LEY 19.925</span>
+      <h3 id="ageModalTitle">¿Eres mayor de 18 años?</h3>
+      <p>
+        Nuestra sección de <strong>Botillería y Combos con Alcohol</strong> es exclusiva para mayores de edad. Al entregar o retirar solicitamos cédula de identidad vigente.
+      </p>
+      <div class="age-modal-actions">
+        <button type="button" class="btn-age-yes" id="confirmAgeYesBtn">✓ Sí, tengo 18 años o más</button>
+        <button type="button" class="btn-age-no" id="confirmAgeNoBtn">Ver solo Almacén y Sin Alcohol</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=1.0"></script>
+</body>
+</html>
