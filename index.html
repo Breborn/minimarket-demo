@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=1.0">
+  <link rel="stylesheet" href="style.css?v=2.0">
 </head>
 <body>
 
@@ -175,25 +175,51 @@
       <div class="catalog-toolbar">
         <div class="search-box-wrap">
           <span class="search-icon" aria-hidden="true">🔍</span>
-          <input type="search" id="catalogSearchInput" placeholder="Buscar cerveza, pisco, vino, pan, hielo, carbón, huevos..." aria-label="Buscar productos en el minimarket">
+          <input type="search" id="catalogSearchInput" placeholder="Buscar cerveza, pisco, pan, hielo, carbón..." aria-label="Buscar productos en el minimarket">
           <button type="button" class="clear-search-btn" id="clearSearchBtn" hidden aria-label="Limpiar búsqueda">✕</button>
         </div>
 
         <div class="quick-toggles">
           <button type="button" class="q-chip active" data-qfilter="all">Todos</button>
-          <button type="button" class="q-chip" data-qfilter="cold">❄️ Listos en Frío</button>
-          <button type="button" class="q-chip" data-qfilter="promo">🔥 Ofertas &amp; Packs</button>
+          <button type="button" class="q-chip" data-qfilter="cold">❄️ En Frío</button>
+          <button type="button" class="q-chip" data-qfilter="promo">🔥 Ofertas</button>
         </div>
       </div>
 
-      <!-- 6 Category Tabs -->
+      <!-- 6 Category Tabs (Horizontal pills on Desktop, clean 3x2 grid on Mobile) -->
       <div class="category-tabs-bar" id="categoryTabs" role="tablist">
-        <button type="button" class="cat-tab active" data-cat="combos">🔥 Combos &amp; Promos</button>
-        <button type="button" class="cat-tab" data-cat="cervezas">🍺 Cervezas &amp; Sidras <small>+18</small></button>
-        <button type="button" class="cat-tab" data-cat="licores">🥃 Vinos &amp; Destilados <small>+18</small></button>
-        <button type="button" class="cat-tab" data-cat="frescos">🥖 Pan, Lácteos &amp; Frescos</button>
-        <button type="button" class="cat-tab" data-cat="despensa">🛒 Despensa &amp; Snacks</button>
-        <button type="button" class="cat-tab" data-cat="bebidas">🧊 Bebidas &amp; Hielo</button>
+        <button type="button" class="cat-tab active" data-cat="combos">
+          <span class="cat-icon">🔥</span>
+          <span class="cat-label-full">Combos &amp; Promos</span>
+          <span class="cat-label-short">Combos</span>
+        </button>
+        <button type="button" class="cat-tab" data-cat="cervezas">
+          <span class="cat-icon">🍺</span>
+          <span class="cat-label-full">Cervezas &amp; Sidras</span>
+          <span class="cat-label-short">Cervezas</span>
+          <small class="cat-18">+18</small>
+        </button>
+        <button type="button" class="cat-tab" data-cat="licores">
+          <span class="cat-icon">🥃</span>
+          <span class="cat-label-full">Vinos &amp; Destilados</span>
+          <span class="cat-label-short">Licores</span>
+          <small class="cat-18">+18</small>
+        </button>
+        <button type="button" class="cat-tab" data-cat="frescos">
+          <span class="cat-icon">🥖</span>
+          <span class="cat-label-full">Pan, Lácteos &amp; Frescos</span>
+          <span class="cat-label-short">Pan &amp; Frescos</span>
+        </button>
+        <button type="button" class="cat-tab" data-cat="despensa">
+          <span class="cat-icon">🛒</span>
+          <span class="cat-label-full">Despensa &amp; Snacks</span>
+          <span class="cat-label-short">Despensa</span>
+        </button>
+        <button type="button" class="cat-tab" data-cat="bebidas">
+          <span class="cat-icon">🧊</span>
+          <span class="cat-label-full">Bebidas &amp; Hielo</span>
+          <span class="cat-label-short">Bebidas</span>
+        </button>
       </div>
 
       <!-- Responsible Alcohol Notice Strip (visible on +18 categories) -->
@@ -442,6 +468,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=1.0"></script>
+  <script src="app.js?v=2.0"></script>
 </body>
 </html>

@@ -88,6 +88,32 @@ const PRODUCTS = [
     promo: true,
     img: 'assets/frescos_pan_despensa.jpg',
   },
+  {
+    id: 'c5',
+    cat: 'combos',
+    name: 'Pack Asado Parrillero & Vino',
+    unit: '2 Vinos Reserva + Carbón 3kg + Papas Rústicas',
+    desc: 'Dos botellas de Carmenère Reserva, saco de carbón de espino de 3 kg y papas rústicas para la espera.',
+    price: 16900,
+    oldPrice: 19600,
+    age18: true,
+    cold: false,
+    promo: true,
+    img: 'assets/vinos_espumantes_gin.jpg',
+  },
+  {
+    id: 'c6',
+    cat: 'combos',
+    name: 'Combo Brindis Espumante & Tabla',
+    unit: 'Espumante Brut Frío + Queso + Salame + Hielo',
+    desc: 'Espumante Brut a 2°C listo para descorchar junto a queso mantecoso, salame laminado y bolsa de hielo.',
+    price: 15490,
+    oldPrice: 17900,
+    age18: true,
+    cold: true,
+    promo: true,
+    img: 'assets/vinos_espumantes_gin.jpg',
+  },
 
   // 2. Cervezas & Sidras (+18)
   {
@@ -139,6 +165,31 @@ const PRODUCTS = [
     promo: false,
     img: 'assets/vinos_espumantes_gin.jpg',
   },
+  {
+    id: 'b5',
+    cat: 'cervezas',
+    name: 'Pack 12 Cervezas Lager Junta',
+    unit: '12 latas x 350ml • En Frío 2°C',
+    desc: 'Formato ahorro ideal para reuniones y asados, directo desde nuestra cámara refrigerada.',
+    price: 10990,
+    oldPrice: 12900,
+    age18: true,
+    cold: true,
+    promo: true,
+    img: 'assets/combos_picoteo_previa.jpg',
+  },
+  {
+    id: 'b6',
+    cat: 'cervezas',
+    name: 'Six-Pack Cerveza Negra Stout Cremosa',
+    unit: '6 botellas x 330ml • 5.5° ABV',
+    desc: 'Tostada con notas a café y cacao amargo, espuma persistente y temperatura ideal.',
+    price: 8800,
+    age18: true,
+    cold: true,
+    promo: false,
+    img: 'assets/botilleria_cervezas_vinos.jpg',
+  },
 
   // 3. Vinos & Destilados (+18)
   {
@@ -186,6 +237,31 @@ const PRODUCTS = [
     desc: 'Destilado con enebro, cítricos y hierbas botánicas más dos aguas tónicas premium heladas.',
     price: 16900,
     oldPrice: 19500,
+    age18: true,
+    cold: true,
+    promo: true,
+    img: 'assets/vinos_espumantes_gin.jpg',
+  },
+  {
+    id: 'l5',
+    cat: 'licores',
+    name: 'Vino Blanco Sauvignon Blanc Frío',
+    unit: 'Botella 750ml • En Cava 2°C',
+    desc: 'Fresco, mineral y cítrico, listo en frío para mariscos, pescados o aperitivo.',
+    price: 6490,
+    age18: true,
+    cold: true,
+    promo: false,
+    img: 'assets/vinos_espumantes_gin.jpg',
+  },
+  {
+    id: 'l6',
+    cat: 'licores',
+    name: 'Aperitivo Spritz Naranja + Espumante',
+    unit: 'Aperitivo 750ml + Brut 750ml Frío',
+    desc: 'El dúo clásico para preparar spritz refrescantes en casa con rodajas de naranja.',
+    price: 15990,
+    oldPrice: 18400,
     age18: true,
     cold: true,
     promo: true,
@@ -242,6 +318,30 @@ const PRODUCTS = [
     promo: true,
     img: 'assets/frescos_pan_despensa.jpg',
   },
+  {
+    id: 'f5',
+    cat: 'frescos',
+    name: 'Jamón Pierna Artesanal Laminado',
+    unit: 'Bandeja fresca 250g',
+    desc: 'Jamón cocido bajo en sodio recién laminado para pan caliente o colaciones.',
+    price: 3490,
+    age18: false,
+    cold: true,
+    promo: false,
+    img: 'assets/frescos_pan_despensa.jpg',
+  },
+  {
+    id: 'f6',
+    cat: 'frescos',
+    name: 'Mantequilla con Sal del Sur + Leche 1L',
+    unit: 'Pan 250g + Leche Entera o Sin Lactosa',
+    desc: 'Mantequilla cremosa sureña acompañada de un litro de leche fresca.',
+    price: 3990,
+    age18: false,
+    cold: true,
+    promo: false,
+    img: 'assets/frescos_pan_despensa.jpg',
+  },
 
   // 5. Despensa & Snacks
   {
@@ -293,6 +393,30 @@ const PRODUCTS = [
     promo: false,
     img: 'assets/hero_minimarket_interior.jpg',
   },
+  {
+    id: 'd5',
+    cat: 'despensa',
+    name: 'Mix Frutos Secos & Maní Tostado',
+    unit: 'Doypack 300g',
+    desc: 'Almendras, castañas de cajú, nueces y maní ligeramente salado ideal para picoteo.',
+    price: 3490,
+    age18: false,
+    cold: false,
+    promo: false,
+    img: 'assets/combos_picoteo_previa.jpg',
+  },
+  {
+    id: 'd6',
+    cat: 'despensa',
+    name: 'Aceite de Oliva Extra Virgen Chileno',
+    unit: 'Botella vidrio oscuro 500ml',
+    desc: 'Prensado en frío de primera extracción, aroma frutado fresco y baja acidez.',
+    price: 6490,
+    age18: false,
+    cold: false,
+    promo: false,
+    img: 'assets/hero_minimarket_interior.jpg',
+  },
 
   // 6. Bebidas & Hielo
   {
@@ -337,9 +461,33 @@ const PRODUCTS = [
     id: 'i4',
     cat: 'bebidas',
     name: 'Jugo Naranja Exprimida 1L + Mineral 1.5L',
-    unit: 'Botella vidrio/PET 1L + Agua con o sin gas',
+    unit: 'Botella 1L + Agua con o sin gas',
     desc: 'Jugo 100% fruta natural refrigerado sin azúcar añadida más botella de agua mineral de manantial.',
     price: 3790,
+    age18: false,
+    cold: true,
+    promo: false,
+    img: 'assets/bebidas_hielo_frio.jpg',
+  },
+  {
+    id: 'i5',
+    cat: 'bebidas',
+    name: 'Pack 4 Aguas Tónicas Premium Frías',
+    unit: '4 botellas vidrio x 200ml',
+    desc: 'Burbuja intensa y quinina natural ideales para coctelería o tomar bien heladas con limón.',
+    price: 4990,
+    age18: false,
+    cold: true,
+    promo: false,
+    img: 'assets/vinos_espumantes_gin.jpg',
+  },
+  {
+    id: 'i6',
+    cat: 'bebidas',
+    name: 'Six-Pack Agua Mineral de Manantial 500ml',
+    unit: '6 botellas x 500ml • Con o Sin Gas',
+    desc: 'Formato práctico refrigerado para hidratación diaria, deporte o mesa.',
+    price: 3490,
     age18: false,
     cold: true,
     promo: false,
@@ -494,12 +642,12 @@ function renderCatalog() {
   grid.innerHTML = items.map((p) => {
     const qty = state.cart[p.id] || 0;
     const leftBadge = p.promo
-      ? '<span class="p-tag p-tag-promo">🔥 Oferta</span>'
+      ? '<span class="p-tag p-tag-promo">Oferta</span>'
       : p.cold
-        ? '<span class="p-tag p-tag-cold">❄️ En Frío 2°C</span>'
+        ? '<span class="p-tag p-tag-cold">❄️ 2°C</span>'
         : '<span></span>';
     const rightBadge = p.age18
-      ? '<span class="p-tag p-tag-18">🔞 +18</span>'
+      ? '<span class="p-tag p-tag-18">+18</span>'
       : p.cold && p.promo
         ? '<span class="p-tag p-tag-cold">❄️ 2°C</span>'
         : '';
